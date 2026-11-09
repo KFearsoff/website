@@ -12,13 +12,15 @@ The real heroes here are the organizations, largely non-commercial donation-fund
 
 Still, the entire "copyleft" thing is having a bit of a rough time ever since demand for chatbots skyrocketed. And as mentioned, licenses are only a single tool in class dynamics, one that is applied unevenly. This understandably made progressive people upset and disillusioned. Many swore off doing public work that is contributing to FOSS, many started publishing their projects (if any) unlicensed, or with funny licenses that make lawyers shake their heads in disappointment but send a pretty clear signal to potential users that they'll be fine.
 
+We have been told an interesting perspective on funny licenses: that them being virally unpredictable is *the point*. Them being weird and coming with no clear-cut social guarantee that copyleft or permissive come with makes them a lot more *personal*: it's no longer a simple game of "pull this dependency", but it's a question of trust towards the developer, and the social connection to them. This provides an obvious path towards building connection and community, whereas traditional FOSS licenses act counter to that and emphasize freeloading.
+
 And frankly? Yeah, we get it. We think the Github-style public commons are no longer viable, and that alternative means of organization are the way forward. Unlicensed and funny licenses make us somewhat *scared*. Not really because we expect to be sued, but just as an OCD thing. So we still prefer to license with EUPL.
 
 So, this one is a weird blost. It is weird because we intended to write it... oh god, *3 years ago*. But what's done is done, and we have spent a large amount of time researching EUPL for purely autistic and OCD reasons, so might as well share our musings with the world. Sure beats another slop news entry, yeah?
 
 ## What's in a license
 
-Let's establish a bit of a common ground. We're quite sceptical of the legal usefulness of software licenses. So, *why* a license at all? What does it *mean*?
+Let's establish a bit of a common ground. We're quite skeptical of the legal usefulness of software licenses. So, *why* a license at all? What does it *mean*?
 
 For us, a license is... a commitment, and a virtue signal, in a good way. "Virtue signalling" was coined as a pejorative by people who have difficulty having morals against those who succeed in this; but by itself, it's perfectly normal. Establishing one's morals is important; and in a public space, it takes the form of speaking out publicly.
 
@@ -28,7 +30,7 @@ But well, in abstract, what makes a "good" license for us? Here are the qualitie
 
 ### Reciprocity
 
-We don't really make many things that blow up in popularity outside our circle of friends, so this point is a little moot. Still, what we're looking for in work in commons (which is what we perceive "FOSS" to be, really) is reciprocity. We are putting our time, effort and soul into something, usually for free. We want to get something in return: some headpats, being said "thanks", or even just the ability to work with somemany on shared good cause.
+We don't really make many things that blow up in popularity outside our circle of friends, so this point is a little moot. Still, what we're looking for in work in commons (which is what we perceive "FOSS" to be, really) is reciprocity. We are putting our time, effort and soul into something, usually for free. We want to get something in return: some headpats, being told "thanks", or even just the ability to work with somemany on shared good cause.
 
 "Copyleft" as a concept slots in nicely here: the "shared good cause" is code that is useful for us and others, and we want it to keep being available and free to modify! This is pretty basic reciprocity.
 
@@ -62,6 +64,16 @@ FSF is not your friend. The "four freedoms" it pursues are of questionable utili
 
 For whichever reason, EUPL being a proper strong copyleft license made FSF quite unhappy, leading it to deny compatibility with GPL: [lol](https://interoperable-europe.ec.europa.eu/collection/eupl/discussion/how-does-fsf-considers-eupl), [lmao](https://interoperable-europe.ec.europa.eu/collection/eupl/discussion/fsf-still-marks-eupl-incompatiple-gpl).
 
+## An aside about FSF and GPL
+
+Okay but real talk, FSF sucks as an org. It going around left and right and pointing fingers to copyleft licenses claiming them to not be "good enough" is not helpful towards making "free" software proliferate, especially when claiming falsehoods about those licenses.
+
+GPL is marketed by FSF as a license that's universal and worldwide-applicable. But it's very much not. GPL is written around the conventions of US copyright law. US law is infamously complicated, with many clauses understood differently between different states, and with existing precedents playing a large role. There's no universality even in the US; and it only gets worse internationally.
+
+In practical terms: EU understanding of copyright law considers "dynamic linking" and "static linking" to not produce derivative works (and therefore to not violate GPL, unlike what it claims), and it posits that "no sublicensing" clause doesn't make sense. EU legislature is generally more applicable all over the world; free trade agreements with EU are common, and having similar laws is quite convenient for that.
+
+Also, skill issue. EUPL is written by just about the best subject matter experts in EU. GPL is written by American lawyers, yes, but is ultimately vetoed by a guy with particular affinity for age of sexual consent laws.
+
 ## EUPL and copyleft
 
 As mentioned in the section on interoperability, EUPL is not "viral": having a dependency on EUPL library does not require relicensing, as only the dependency is EUPL-licensed. That's considered "weak" copyleft, as opposed to "strong" (viral) copyleft. This makes it practical to write and distribute EUPL-licensed libraries.
@@ -71,6 +83,8 @@ A common confusion about EUPL has to do with its compatibility clause. This conf
 This is tricky, so an example would help. Common example is that it's possible to "relicense" the work to `MPL-2.0`, by including some EUPL code directly into the `MPL-2.0` application code. But: `MPL-2.0` *does not conflict* with EUPL. MPL is "weaker" and requires less guarantees, but it doesn't *forbid* placing additional ones. EUPL is explicitly compatible with MPL, and it places *additional* guarantees: publishing source code and covering SaaS. So: the "entire work" is `MPL-2.0`, majority of code is also `MPL-2.0`, but there's a bit of EUPL code that requires the source code of the EUPL part to be distributed *always*, including with SaaS.
 
 If you are confused, you are not alone! Copyright is very tricky around "entire work" part. The license for the "entire work" isn't necessarily the same as of its components; but components are still licensed as they originally are, and so their obligations need to be met in full. If you still care, track license provenance with [REUSE](https://reuse.software/), it will save you from a lot of headaches.
+
+Confusedly, the bit about "entire work" is also called "sublicensing". "To sublicense" is to include a component licensed as A into an overall work licensed as B. This is very explicitly supported by EUPL (called ["downstream compatibility"](https://interoperable-europe.ec.europa.eu/collection/eupl/matrix-eupl-compatible-open-source-licences)), whereas GPL claims that sublicensing for it is *impossible*. This seems kinda dubious; EU's understanding of copyright especially seems to suggest that sublicensing is inherent to licensing in general, and is the mechanism that allows proprietary licenses to exist at all.
 
 Also, let us emphasize: source code of EUPL-licensed parts needs to be distributed *always*, including with SaaS. EUPL defines network access as "distribution/communication", so accessing a service that is based on EUPL code means source code needs to be provided. We have AGPLv3 at home, but better!
 
@@ -82,6 +96,8 @@ EUPL can be used for libraries, and for applications. And in practice, it works 
 
 - *For applications*, EUPL is analogous to AGPLv3: usage over the network requires disclosing source code. This is what makes EUPL toxic to Google, and what makes it reciprocal.
 - *For libraries*, EUPL is analogous to `LGPL-2.0` *with static linking exception*, and so can be served with a notice and link to the library's source code. However, if the library is *modified*, the modifications need to be provided, even over the network. This makes patching libraries without contributing back to upstream impractical, and makes it reciprocal.
+
+This is really convenient! Put simply, this single license is fit for libraries, applications and network services alike. There's no such confusion as with LGPL vs GPL vs AGPL usage.
 
 Actually, while writing this blost, we [found](https://interoperable-europe.ec.europa.eu/collection/eupl/how-use-eupl#:~:text=Law%2E-,The%20EUPL%20is,Work%2E) an absolutely delightful quote from the EUPL FAQ, which we'll present in full:
 
