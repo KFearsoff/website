@@ -1,8 +1,12 @@
 # EUPL is great
 
+<!-- Megumi -->
+
 Once upon a time, the internets used to have a phrase "IANAL" in blog posts such as these. Aside from being an Americanism (something about unauthorized practice of law), and of questionable usefulness (doubt this would fly in court; though then again, America!), it is also clearly lacking a ♡ (heart kaomoji).
 
 Alas, copyright is dead, and so is software licensing. The most obvious issue is, of course, that Scam Altman can fool the entire copyright system by downloading all internet 100 times over and encoding this into matrices, and then claim that poking at them produces new works (even when it contains the same words, verbatim). But it's not the only one.
+
+<!-- Milkshake -->
 
 Quite frankly, software licensing has been struggling for quite a while. Do not be fooled by the paragraph above - copyright is working as designed. It's a legal tool to secure big capital, and big capital being given leeway to wiggle around the law is nothing new. Software licenses were a bit interesting - they are distribution of certain rights bestowed upon the user by the copyright holder. More interesting yet was "copyleft" - the idea that the rights would be viral and self-sustaining, and changing them would be extremely difficult without near-universal consent.
 
@@ -44,6 +48,8 @@ There's only so much one can do here, when all software can be license laundered
 
 ### Interoperability
 
+<!-- Megumi -->
+
 In abstract, EUPL is similar to AGPLv3. But *wow*, AGPLv3 does *not* play nice.
 
 Did you know that BSD4 clause (permissive open source) is [incompatible with GPL](https://opensource.stackexchange.com/questions/8040/why-does-the-clause-3-of-4-clause-bsd-makes-it-incompatible-with-gpl)? Or [OpenSSL license](https://www.gnu.org/licenses/license-list.en.html#OpenSSL)? GPL is viral and requires users to license also GPL; or have license *explicitly* provide compatibility clauses with GPL. And that's before even getting into the part where "dynamic linking" is fine but "static linking" is not. It's [weird and legally dubious](https://interoperable-europe.ec.europa.eu/collection/eupl/matrix-eupl-compatible-open-source-licences#section-3) and also hostile to languages like Rust, gee thanks there.
@@ -53,6 +59,8 @@ EUPL is pretty nice in this regard: you pay for what you use. Using a EUPL libra
 EUPL also has a [list of compatible licenses](https://interoperable-europe.ec.europa.eu/sites/default/files/document/2014-02/General%20EUPL%20v1.1%20compatibility%20Matrix%20v08.pdf), both ways: pretty nice to avoid guessing if licensing is compatible or not.
 
 ### Accessibility
+
+<!-- Milkshake -->
 
 Honestly, this part is quite lacking. EUPL... tries. It's [translated to 23 languages](https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12), which is probably relevant for courts and lawyers who don't specialize in software. It's also made by EU, which means the text is generally more legible and understandable to a laycreature like us.
 
@@ -66,6 +74,8 @@ For whichever reason, EUPL being a proper strong copyleft license made FSF quite
 
 ## An aside about FSF and GPL
 
+<!-- Megumi -->
+
 Okay but real talk, FSF sucks as an org. It going around left and right and pointing fingers to copyleft licenses claiming them to not be "good enough" is not helpful towards making "free" software proliferate, especially when claiming falsehoods about those licenses.
 
 GPL is marketed by FSF as a license that's universal and worldwide-applicable. But it's very much not. GPL is written around the conventions of US copyright law. US law is infamously complicated, with many clauses understood differently between different states, and with existing precedents playing a large role. There's no universality even in the US; and it only gets worse internationally.
@@ -75,6 +85,8 @@ In practical terms: EU understanding of copyright law considers "dynamic linking
 Also, skill issue. EUPL is written by just about the best subject matter experts in EU. GPL is written by American lawyers, yes, but is ultimately vetoed by a guy with particular affinity for age of sexual consent laws.
 
 ## EUPL and copyleft
+
+<!-- Milkshake -->
 
 As mentioned in the section on interoperability, EUPL is not "viral": having a dependency on EUPL library does not require relicensing, as only the dependency is EUPL-licensed. That's considered "weak" copyleft, as opposed to "strong" (viral) copyleft. This makes it practical to write and distribute EUPL-licensed libraries.
 
@@ -106,6 +118,8 @@ Actually, while writing this blost, we [found](https://interoperable-europe.ec.e
 *Damn.*
 
 ## Small things to like about EUPL
+
+<!-- Megumi -->
 
 Okay, there's a lot, so time for the lightning round.
 
